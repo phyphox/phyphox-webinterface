@@ -229,8 +229,8 @@ step with the apps): a value or edit element with a `value`/`edit` configuration
 with a `unitId*` show their unit as the experiment names it, or its counterpart when `unitSystem`
 says `metric` or `imperial`; a click or tap on the unit of a value or edit element, or on an axis
 title area of a maximized graph (below the plot for x, left of it for y, on the colour scale for z),
-opens a dialog with the units of that quantity, grouped by system, the experiment's marked as its
-default. The choice is page-local and not stored. Everything the element shows is converted (the
+opens a dialog with the units of that quantity, grouped by system, the experiment's marked
+"(default)". The choice is page-local and not stored. Everything the element shows is converted (the
 value with the precision rule, the field and its limits, the chart's data, ranges, ticks and the
 picker's read-outs, with differences and slopes carrying the scale alone), while the REST API keeps
 carrying the buffers' original values: a pick output and a typed value are converted back before
